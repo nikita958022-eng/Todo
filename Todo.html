@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="input">
+    <button id="button1">Add Todo</button>
+    <button id="button2">Clear Todo</button>
+
+    <h1>Todos</h1>
+    <ul></ul>
+
+    <script>
+        const input=document.querySelector('#input')
+        const button1=document.querySelector('#button1')
+        const button2=document.querySelector('#button2')
+        const ul=document.querySelector('ul')
+
+        button1.addEventListener('click',()=>{
+            let todo=button1.value.trim();
+            button1.value='';
+            //check input is empty 
+            if(todo===''){
+                alert('please enter a todo');
+                return
+            }
+            
+
+              //create a new li element
+              const li=document.createElement('li')  
+              li.innerHTML=`${todo} <button>deleted</button>`
+            
+
+              //add stylew
+              li.style.backgroundColor='yellow'
+              li.style.padding='5px'
+              
+              allTodos.append(li)
+
+            
+        })
+
+        clearTodo.addEventListener('click',()=>{
+
+        })
+
+        clearTodo
+    </script>
+</body>
+</html>
